@@ -138,7 +138,8 @@ def fetch_live(domain: str, api_key: str, run_id: str, base: str = API_BASE,
             with opener(req, timeout=30) as resp:
                 return json.loads(resp.read().decode("utf-8"))
         except urllib.error.HTTPError as exc:
-            if exc.code == 404:
+            if exc.code in (404, 422):
+                exc.close()
                 return None
             if exc.code in FATAL_STATUSES:
                 detail = ""
@@ -146,7 +147,9 @@ def fetch_live(domain: str, api_key: str, run_id: str, base: str = API_BASE,
                     detail = json.loads(exc.read().decode("utf-8")).get("error", {}).get("message", "")
                 except Exception:
                     pass
+                exc.close()
                 raise FatalApiError(f"HTTP {exc.code}: {FATAL_STATUSES[exc.code]}. {detail}".strip())
+            exc.close()
             if exc.code not in RETRY_STATUSES or attempt == retries:
                 raise
         except urllib.error.URLError:
@@ -194,7 +197,8 @@ def build_register(responses: dict) -> dict:
                 providers[("s", key)] = {
                     "identification_code": sub_lei, "type_of_code": "LEI" if sub_lei else "",
                     "legal_name": row.get("subprocessor_name") or "", "domain": row.get("subprocessor_domain") or "",
-                    "country": "", "ultimate_parent_lei": "",
+                    "country": row.get("subprocessor_lei_country") or "",
+                    "ultimate_parent_lei": row.get("subprocessor_ultimate_parent_lei") or "",
                     "chain_position": "subcontractor (rank 2)", "linked_vendors": "",
                 }
     for (kind, key), p in providers.items():
@@ -240,7 +244,7 @@ def run(vendors_csv: str, out_dir: str, *, offline: bool = False, api_key: str =
             log(f"  {d}: {len(data['rows'])} subprocessors")
         else:
             unmatched.append(d)
-            log(f"  {d}: no published subprocessor list tracked (not charged)")
+            log(f"  {d}: no subprocessor list tracked for this domain (not charged)")
     reg = build_register(responses)
     os.makedirs(out_dir, exist_ok=True)
     write_csv(os.path.join(out_dir, "b_05_01_providers.csv"), B0501_COLUMNS, reg["b0501"])
@@ -300,6 +304,9 @@ def main(argv=None) -> int:
     except FatalApiError as exc:
         print(str(exc), file=sys.stderr)
         return 3
+    except (urllib.error.URLError, OSError) as exc:
+        print(f"Could not reach the API: {exc}", file=sys.stderr)
+        return 4
     sys.stdout.write(json.dumps(s, indent=2) + "\n" if quiet else render_summary(s, a.out))
     return 0
 

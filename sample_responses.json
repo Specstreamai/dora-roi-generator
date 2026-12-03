@@ -47,7 +47,9 @@
      "processing_countries": "US",
      "service_scope": "AI Processing",
      "source_url": "https://www.hackerone.com/terms/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "hackerone.com",
@@ -62,7 +64,9 @@
      "processing_countries": "US",
      "service_scope": "Content Management and File Sharing",
      "source_url": "https://www.hackerone.com/terms/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "hackerone.com",
@@ -77,7 +81,9 @@
      "processing_countries": "US",
      "service_scope": "Content Delivery Network and DDoS Prevention",
      "source_url": "https://www.hackerone.com/terms/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "hackerone.com",
@@ -92,7 +98,9 @@
      "processing_countries": "US",
      "service_scope": "AI Processing",
      "source_url": "https://www.hackerone.com/terms/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "hackerone.com",
@@ -107,7 +115,9 @@
      "processing_countries": "US",
      "service_scope": "Customer Service",
      "source_url": "https://www.hackerone.com/terms/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "hackerone.com",
@@ -122,7 +132,9 @@
      "processing_countries": "US",
      "service_scope": "Collaboration and Communication",
      "source_url": "https://www.hackerone.com/terms/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "RCGZFPDMRW58VJ54VR07",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "hackerone.com",
@@ -137,7 +149,9 @@
      "processing_countries": "US",
      "service_scope": "Payment Processor",
      "source_url": "https://www.hackerone.com/terms/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "254900VYCQ4K0SLSXF22",
+     "subprocessor_lei_country": "IE"
     },
     {
      "provider_domain": "hackerone.com",
@@ -152,7 +166,9 @@
      "processing_countries": "US",
      "service_scope": "Workflow Automation",
      "source_url": "https://www.hackerone.com/terms/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "hackerone.com",
@@ -167,7 +183,9 @@
      "processing_countries": "US",
      "service_scope": "Enterprise Management",
      "source_url": "https://www.hackerone.com/terms/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     }
    ]
   },
@@ -216,7 +234,9 @@
      "processing_countries": "US",
      "service_scope": "AI model provider",
      "source_url": "https://www.airtable.com/company/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "airtable.com",
@@ -231,7 +251,9 @@
      "processing_countries": "US",
      "service_scope": "AI-powered internet search and browsing",
      "source_url": "https://www.airtable.com/company/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "airtable.com",
@@ -246,7 +268,9 @@
      "processing_countries": "US",
      "service_scope": "Customer support services",
      "source_url": "https://www.airtable.com/company/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "airtable.com",
@@ -261,7 +285,9 @@
      "processing_countries": "US",
      "service_scope": "Two-factor authentication",
      "source_url": "https://www.airtable.com/company/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "airtable.com",
@@ -276,7 +302,9 @@
      "processing_countries": "US",
      "service_scope": "Video conferencing, call recording",
      "source_url": "https://www.airtable.com/company/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     }
    ]
   },
@@ -325,7 +353,9 @@
      "processing_countries": "US",
      "service_scope": "Analytics on product use",
      "source_url": "https://clickup.com/terms/dpa/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "clickup.com",
@@ -340,7 +370,9 @@
      "processing_countries": "US",
      "service_scope": "Logging and Monitoring",
      "source_url": "https://clickup.com/terms/dpa/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "clickup.com",
@@ -355,7 +387,9 @@
      "processing_countries": "US",
      "service_scope": "Mobile app notifications, analytics, Application AI Functionality",
      "source_url": "https://clickup.com/terms/dpa/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "5493006MHB84DD0ZWV18",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "clickup.com",
@@ -370,7 +404,9 @@
      "processing_countries": "US",
      "service_scope": "Application AI Functionality",
      "source_url": "https://clickup.com/terms/dpa/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "clickup.com",
@@ -385,7 +421,9 @@
      "processing_countries": "US",
      "service_scope": "Customer relationship management (CRM)",
      "source_url": "https://clickup.com/terms/dpa/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "clickup.com",
@@ -400,7 +438,9 @@
      "processing_countries": "US",
      "service_scope": "Business Intelligence (BI) Analytics",
      "source_url": "https://clickup.com/terms/dpa/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "GB"
     },
     {
      "provider_domain": "clickup.com",
@@ -415,7 +455,9 @@
      "processing_countries": "US",
      "service_scope": "Data warehouse",
      "source_url": "https://clickup.com/terms/dpa/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "clickup.com",
@@ -430,7 +472,9 @@
      "processing_countries": "US",
      "service_scope": "Data visualization",
      "source_url": "https://clickup.com/terms/dpa/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     }
    ]
   },
@@ -479,7 +523,9 @@
      "processing_countries": "US",
      "service_scope": "Web search",
      "source_url": "https://replit.com/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "NL"
     },
     {
      "provider_domain": "replit.com",
@@ -494,7 +540,9 @@
      "processing_countries": "US",
      "service_scope": "Customer support",
      "source_url": "https://replit.com/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "replit.com",
@@ -509,7 +557,9 @@
      "processing_countries": "CA",
      "service_scope": "Customer support",
      "source_url": "https://replit.com/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "CA"
     },
     {
      "provider_domain": "replit.com",
@@ -524,7 +574,9 @@
      "processing_countries": "US",
      "service_scope": "Marketing",
      "source_url": "https://replit.com/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "replit.com",
@@ -539,7 +591,9 @@
      "processing_countries": "US",
      "service_scope": "Cloud infrastructure",
      "source_url": "https://replit.com/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "replit.com",
@@ -554,7 +608,9 @@
      "processing_countries": "US",
      "service_scope": "AI infrastructure platform",
      "source_url": "https://replit.com/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "replit.com",
@@ -569,7 +625,9 @@
      "processing_countries": "US",
      "service_scope": "Identity verification",
      "source_url": "https://replit.com/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "replit.com",
@@ -584,7 +642,9 @@
      "processing_countries": "US",
      "service_scope": "Analytics",
      "source_url": "https://replit.com/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "replit.com",
@@ -599,7 +659,9 @@
      "processing_countries": "US",
      "service_scope": "Analytics and identity",
      "source_url": "https://replit.com/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "replit.com",
@@ -614,7 +676,9 @@
      "processing_countries": "US",
      "service_scope": "SMS verification",
      "source_url": "https://replit.com/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "replit.com",
@@ -629,7 +693,9 @@
      "processing_countries": "US",
      "service_scope": "Customer support",
      "source_url": "https://replit.com/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     }
    ]
   },
@@ -678,7 +744,9 @@
      "processing_countries": "",
      "service_scope": "Payment / collection partner",
      "source_url": "https://www.flywire.com/legal/sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": ""
     },
     {
      "provider_domain": "flywire.com",
@@ -693,7 +761,9 @@
      "processing_countries": "US",
      "service_scope": "Application used to send email communications",
      "source_url": "https://www.flywire.com/legal/sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "flywire.com",
@@ -708,7 +778,9 @@
      "processing_countries": "AU",
      "service_scope": "Cloud-based virus scanning",
      "source_url": "https://www.flywire.com/legal/sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "flywire.com",
@@ -723,7 +795,9 @@
      "processing_countries": "EU;GLOBAL;IN",
      "service_scope": "Payment / collection partner",
      "source_url": "https://www.flywire.com/legal/sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "7LTWFZYICNSX8D621K86",
+     "subprocessor_lei_country": "DE"
     },
     {
      "provider_domain": "flywire.com",
@@ -738,7 +812,9 @@
      "processing_countries": "GB",
      "service_scope": "Compliance screening tool",
      "source_url": "https://www.flywire.com/legal/sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "flywire.com",
@@ -753,7 +829,9 @@
      "processing_countries": "GB",
      "service_scope": "Data service provider for mandate/direct debit management",
      "source_url": "https://www.flywire.com/legal/sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "636700F2MKAIK9XKVH06",
+     "subprocessor_lei_country": "DE"
     },
     {
      "provider_domain": "flywire.com",
@@ -768,7 +846,9 @@
      "processing_countries": "EU",
      "service_scope": "Analytics with access to IP address, device and interaction data",
      "source_url": "https://www.flywire.com/legal/sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "5493006MHB84DD0ZWV18",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "flywire.com",
@@ -783,7 +863,9 @@
      "processing_countries": "US",
      "service_scope": "Webinar services used for demos and trainings for Sertifi's clients",
      "source_url": "https://www.flywire.com/legal/sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "flywire.com",
@@ -798,7 +880,9 @@
      "processing_countries": "US",
      "service_scope": "Client credit risk assessment and portfolio monitoring",
      "source_url": "https://www.flywire.com/legal/sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "549300GCEDD8YCF5WU84",
+     "subprocessor_lei_country": "GB"
     },
     {
      "provider_domain": "flywire.com",
@@ -813,7 +897,9 @@
      "processing_countries": "US",
      "service_scope": "Merchant background checks",
      "source_url": "https://www.flywire.com/legal/sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "flywire.com",
@@ -828,7 +914,9 @@
      "processing_countries": "SE",
      "service_scope": "Payment / collection partner",
      "source_url": "https://www.flywire.com/legal/sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "SE"
     },
     {
      "provider_domain": "flywire.com",
@@ -843,7 +931,9 @@
      "processing_countries": "US",
      "service_scope": "Identify verification tool",
      "source_url": "https://www.flywire.com/legal/sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "flywire.com",
@@ -858,7 +948,9 @@
      "processing_countries": "AU",
      "service_scope": "Immigration dept",
      "source_url": "https://www.flywire.com/legal/sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "NL"
     },
     {
      "provider_domain": "flywire.com",
@@ -873,7 +965,9 @@
      "processing_countries": "US",
      "service_scope": "Workflow automation",
      "source_url": "https://www.flywire.com/legal/sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     }
    ]
   },
@@ -922,7 +1016,9 @@
      "processing_countries": "",
      "service_scope": "Content delivery network",
      "source_url": "https://corp.kaltura.com/legal/privacy/subprocessors-list/",
-     "last_verified_utc": "2026-11-11T00:00:00Z"
+     "last_verified_utc": "2026-11-11T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "kaltura.com",
@@ -937,7 +1033,9 @@
      "processing_countries": "US",
      "service_scope": "Cloud-based data and AI platform to process, store, analyse, and govern data",
      "source_url": "https://corp.kaltura.com/legal/privacy/subprocessors-list/",
-     "last_verified_utc": "2026-11-11T00:00:00Z"
+     "last_verified_utc": "2026-11-11T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "kaltura.com",
@@ -952,7 +1050,9 @@
      "processing_countries": "",
      "service_scope": "For Pathfactory product support infrastructure",
      "source_url": "https://corp.kaltura.com/legal/privacy/subprocessors-list/",
-     "last_verified_utc": "2026-11-11T00:00:00Z"
+     "last_verified_utc": "2026-11-11T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "kaltura.com",
@@ -967,7 +1067,9 @@
      "processing_countries": "",
      "service_scope": "Electronic signature and contract management",
      "source_url": "https://corp.kaltura.com/legal/privacy/subprocessors-list/",
-     "last_verified_utc": "2026-11-11T00:00:00Z"
+     "last_verified_utc": "2026-11-11T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "kaltura.com",
@@ -982,7 +1084,9 @@
      "processing_countries": "",
      "service_scope": "Content delivery network",
      "source_url": "https://corp.kaltura.com/legal/privacy/subprocessors-list/",
-     "last_verified_utc": "2026-11-11T00:00:00Z"
+     "last_verified_utc": "2026-11-11T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "kaltura.com",
@@ -997,7 +1101,9 @@
      "processing_countries": "",
      "service_scope": "Customer Support",
      "source_url": "https://corp.kaltura.com/legal/privacy/subprocessors-list/",
-     "last_verified_utc": "2026-11-11T00:00:00Z"
+     "last_verified_utc": "2026-11-11T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "kaltura.com",
@@ -1012,7 +1118,9 @@
      "processing_countries": "",
      "service_scope": "Content creation tool",
      "source_url": "https://corp.kaltura.com/legal/privacy/subprocessors-list/",
-     "last_verified_utc": "2026-11-11T00:00:00Z"
+     "last_verified_utc": "2026-11-11T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "GB"
     },
     {
      "provider_domain": "kaltura.com",
@@ -1027,7 +1135,9 @@
      "processing_countries": "",
      "service_scope": "Billing and accounting",
      "source_url": "https://corp.kaltura.com/legal/privacy/subprocessors-list/",
-     "last_verified_utc": "2026-11-11T00:00:00Z"
+     "last_verified_utc": "2026-11-11T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "2138005RN5XYLTF8G138",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "kaltura.com",
@@ -1042,7 +1152,9 @@
      "processing_countries": "IE",
      "service_scope": "For Pathfactory product support infrastructure",
      "source_url": "https://corp.kaltura.com/legal/privacy/subprocessors-list/",
-     "last_verified_utc": "2026-11-11T00:00:00Z"
+     "last_verified_utc": "2026-11-11T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     }
    ]
   },
@@ -1091,7 +1203,9 @@
      "processing_countries": "",
      "service_scope": "Data Center & Hosting",
      "source_url": "https://arcticwolf.com/terms/sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "ZXTILKJKG63JELOEG630",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "arcticwolf.com",
@@ -1106,7 +1220,9 @@
      "processing_countries": "",
      "service_scope": "Data Warehouse Storage, Management, and Analysis with AI enabled functionality",
      "source_url": "https://arcticwolf.com/terms/sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "arcticwolf.com",
@@ -1121,7 +1237,9 @@
      "processing_countries": "",
      "service_scope": "Code and Configuration Repository",
      "source_url": "https://arcticwolf.com/terms/sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "INR2EJN1ERAN0W5ZP974",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "arcticwolf.com",
@@ -1136,7 +1254,9 @@
      "processing_countries": "",
      "service_scope": "Email Security",
      "source_url": "https://arcticwolf.com/terms/sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "GB"
     },
     {
      "provider_domain": "arcticwolf.com",
@@ -1151,7 +1271,9 @@
      "processing_countries": "",
      "service_scope": "User Authentication",
      "source_url": "https://arcticwolf.com/terms/sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "arcticwolf.com",
@@ -1166,7 +1288,9 @@
      "processing_countries": "",
      "service_scope": "User Experience Metrics",
      "source_url": "https://arcticwolf.com/terms/sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "arcticwolf.com",
@@ -1181,7 +1305,9 @@
      "processing_countries": "",
      "service_scope": "Logging, Data Aggregation, Visualization",
      "source_url": "https://arcticwolf.com/terms/sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "arcticwolf.com",
@@ -1196,7 +1322,9 @@
      "processing_countries": "",
      "service_scope": "Email transactions",
      "source_url": "https://arcticwolf.com/terms/sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     }
    ]
   },
@@ -1245,7 +1373,9 @@
      "processing_countries": "US",
      "service_scope": "Payment processing and fraud protection.",
      "source_url": "https://www.lecturio.com/dataprotection/sub-processor/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "lecturio.com",
@@ -1260,7 +1390,9 @@
      "processing_countries": "US",
      "service_scope": "Content delivery network and security",
      "source_url": "https://www.lecturio.com/dataprotection/sub-processor/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "lecturio.com",
@@ -1275,7 +1407,9 @@
      "processing_countries": "US",
      "service_scope": "Email verification & Lead discovery",
      "source_url": "https://www.lecturio.com/dataprotection/sub-processor/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "DE"
     },
     {
      "provider_domain": "lecturio.com",
@@ -1290,7 +1424,9 @@
      "processing_countries": "DE",
      "service_scope": "Job Applications & Recruiting",
      "source_url": "https://www.lecturio.com/dataprotection/sub-processor/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "DE"
     },
     {
      "provider_domain": "lecturio.com",
@@ -1305,7 +1441,9 @@
      "processing_countries": "US",
      "service_scope": "Advertisment",
      "source_url": "https://www.lecturio.com/dataprotection/sub-processor/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "lecturio.com",
@@ -1320,7 +1458,9 @@
      "processing_countries": "US",
      "service_scope": "Security, Fraud Prevention, Content Delivery Network and IT Operations",
      "source_url": "https://www.lecturio.com/dataprotection/sub-processor/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "lecturio.com",
@@ -1335,7 +1475,9 @@
      "processing_countries": "US",
      "service_scope": "AI Services",
      "source_url": "https://www.lecturio.com/dataprotection/sub-processor/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "lecturio.com",
@@ -1350,7 +1492,9 @@
      "processing_countries": "US",
      "service_scope": "Advertisment",
      "source_url": "https://www.lecturio.com/dataprotection/sub-processor/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "lecturio.com",
@@ -1365,7 +1509,9 @@
      "processing_countries": "US",
      "service_scope": "Data Integration & Workflow Automation",
      "source_url": "https://www.lecturio.com/dataprotection/sub-processor/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "lecturio.com",
@@ -1380,7 +1526,9 @@
      "processing_countries": "US",
      "service_scope": "Customer Support",
      "source_url": "https://www.lecturio.com/dataprotection/sub-processor/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     }
    ]
   },
@@ -1429,7 +1577,9 @@
      "processing_countries": "",
      "service_scope": "iPhone Push Notifications",
      "source_url": "https://www.milestonesys.com/products/arcules-subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "milestonesys.com",
@@ -1444,7 +1594,9 @@
      "processing_countries": "",
      "service_scope": "Web Hosting",
      "source_url": "https://www.milestonesys.com/products/arcules-subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "IT"
     },
     {
      "provider_domain": "milestonesys.com",
@@ -1459,7 +1611,9 @@
      "processing_countries": "",
      "service_scope": "Serve, Store, & Process Customer Info",
      "source_url": "https://www.milestonesys.com/products/arcules-subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "5493006MHB84DD0ZWV18",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "milestonesys.com",
@@ -1474,7 +1628,9 @@
      "processing_countries": "",
      "service_scope": "Click Tracking, Ad Retargeting",
      "source_url": "https://www.milestonesys.com/products/arcules-subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "INR2EJN1ERAN0W5ZP974",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "milestonesys.com",
@@ -1489,7 +1645,9 @@
      "processing_countries": "",
      "service_scope": "Serve, Store, & Process Customer Info",
      "source_url": "https://www.milestonesys.com/products/arcules-subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "milestonesys.com",
@@ -1504,7 +1662,9 @@
      "processing_countries": "",
      "service_scope": "Content Moderation",
      "source_url": "https://www.milestonesys.com/products/arcules-subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "milestonesys.com",
@@ -1519,7 +1679,9 @@
      "processing_countries": "",
      "service_scope": "Customer Billing",
      "source_url": "https://www.milestonesys.com/products/arcules-subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "2138005RN5XYLTF8G138",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "milestonesys.com",
@@ -1534,7 +1696,9 @@
      "processing_countries": "",
      "service_scope": "Customer Relationship Management",
      "source_url": "https://www.milestonesys.com/products/arcules-subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     }
    ]
   },
@@ -1583,7 +1747,9 @@
      "processing_countries": "US",
      "service_scope": "Enterprise AI Model Access and Platform",
      "source_url": "https://caylent.com/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "caylent.com",
@@ -1598,7 +1764,9 @@
      "processing_countries": "US",
      "service_scope": "Applicant tracking system and recruiting software",
      "source_url": "https://caylent.com/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "caylent.com",
@@ -1613,7 +1781,9 @@
      "processing_countries": "US",
      "service_scope": "CRM System",
      "source_url": "https://caylent.com/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "caylent.com",
@@ -1628,7 +1798,9 @@
      "processing_countries": "US",
      "service_scope": "Website Analytics and Session Recording",
      "source_url": "https://caylent.com/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "caylent.com",
@@ -1643,7 +1815,9 @@
      "processing_countries": "US",
      "service_scope": "LLM API Services",
      "source_url": "https://caylent.com/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "caylent.com",
@@ -1658,7 +1832,9 @@
      "processing_countries": "US",
      "service_scope": "CRM System",
      "source_url": "https://caylent.com/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "caylent.com",
@@ -1673,7 +1849,9 @@
      "processing_countries": "US",
      "service_scope": "Internet Calling Tool",
      "source_url": "https://caylent.com/subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     }
    ]
   },
@@ -1722,7 +1900,9 @@
      "processing_countries": "GLOBAL",
      "service_scope": "Authentication management for customers utilizing Single Sign On authentication",
      "source_url": "https://lp.chartbeat.com/subProcessors",
-     "last_verified_utc": "2026-11-26T00:00:00Z"
+     "last_verified_utc": "2026-11-26T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "chartbeat.com",
@@ -1737,7 +1917,9 @@
      "processing_countries": "GLOBAL",
      "service_scope": "Document generation",
      "source_url": "https://lp.chartbeat.com/subProcessors",
-     "last_verified_utc": "2026-11-26T00:00:00Z"
+     "last_verified_utc": "2026-11-26T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "chartbeat.com",
@@ -1752,7 +1934,9 @@
      "processing_countries": "GLOBAL",
      "service_scope": "Analytics for usage of the Chartbeat product",
      "source_url": "https://lp.chartbeat.com/subProcessors",
-     "last_verified_utc": "2026-11-26T00:00:00Z"
+     "last_verified_utc": "2026-11-26T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "chartbeat.com",
@@ -1767,7 +1951,9 @@
      "processing_countries": "GLOBAL",
      "service_scope": "Sales email platform",
      "source_url": "https://lp.chartbeat.com/subProcessors",
-     "last_verified_utc": "2026-11-26T00:00:00Z"
+     "last_verified_utc": "2026-11-26T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "chartbeat.com",
@@ -1782,7 +1968,9 @@
      "processing_countries": "GLOBAL",
      "service_scope": "Data aggregator for CRM data",
      "source_url": "https://lp.chartbeat.com/subProcessors",
-     "last_verified_utc": "2026-11-26T00:00:00Z"
+     "last_verified_utc": "2026-11-26T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "chartbeat.com",
@@ -1797,7 +1985,9 @@
      "processing_countries": "GLOBAL",
      "service_scope": "Analytics and in-product messaging",
      "source_url": "https://lp.chartbeat.com/subProcessors",
-     "last_verified_utc": "2026-11-26T00:00:00Z"
+     "last_verified_utc": "2026-11-26T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "chartbeat.com",
@@ -1812,7 +2002,9 @@
      "processing_countries": "GLOBAL",
      "service_scope": "Customer issue tracking",
      "source_url": "https://lp.chartbeat.com/subProcessors",
-     "last_verified_utc": "2026-11-26T00:00:00Z"
+     "last_verified_utc": "2026-11-26T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "chartbeat.com",
@@ -1827,7 +2019,9 @@
      "processing_countries": "US",
      "service_scope": "Customer issue tracking",
      "source_url": "https://lp.chartbeat.com/subProcessors",
-     "last_verified_utc": "2026-11-26T00:00:00Z"
+     "last_verified_utc": "2026-11-26T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "chartbeat.com",
@@ -1842,7 +2036,9 @@
      "processing_countries": "US",
      "service_scope": "Hosting.",
      "source_url": "https://lp.chartbeat.com/subProcessors",
-     "last_verified_utc": "2026-11-26T00:00:00Z"
+     "last_verified_utc": "2026-11-26T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "chartbeat.com",
@@ -1857,7 +2053,9 @@
      "processing_countries": "US",
      "service_scope": "Cloud-based Revenue Growth platform",
      "source_url": "https://lp.chartbeat.com/subProcessors",
-     "last_verified_utc": "2026-11-26T00:00:00Z"
+     "last_verified_utc": "2026-11-26T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "FR"
     },
     {
      "provider_domain": "chartbeat.com",
@@ -1872,7 +2070,9 @@
      "processing_countries": "GLOBAL",
      "service_scope": "Survey provider",
      "source_url": "https://lp.chartbeat.com/subProcessors",
-     "last_verified_utc": "2026-11-26T00:00:00Z"
+     "last_verified_utc": "2026-11-26T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "IE"
     },
     {
      "provider_domain": "chartbeat.com",
@@ -1887,7 +2087,9 @@
      "processing_countries": "JP",
      "service_scope": "Customer support",
      "source_url": "https://lp.chartbeat.com/subProcessors",
-     "last_verified_utc": "2026-11-26T00:00:00Z"
+     "last_verified_utc": "2026-11-26T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "FR"
     }
    ]
   },
@@ -1936,7 +2138,9 @@
      "processing_countries": "US",
      "service_scope": "Cloud infrastructure, disaster recovery",
      "source_url": "https://www.workwave.com/dpa-sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "workwave.com",
@@ -1951,7 +2155,9 @@
      "processing_countries": "US",
      "service_scope": "AI Tools",
      "source_url": "https://www.workwave.com/dpa-sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "workwave.com",
@@ -1966,7 +2172,9 @@
      "processing_countries": "US",
      "service_scope": "Cloud hosting",
      "source_url": "https://www.workwave.com/dpa-sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "549300EPISPY3RE3DL21",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "workwave.com",
@@ -1981,7 +2189,9 @@
      "processing_countries": "US",
      "service_scope": "Data pipeline and ELT",
      "source_url": "https://www.workwave.com/dpa-sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "workwave.com",
@@ -1996,7 +2206,9 @@
      "processing_countries": "US",
      "service_scope": "Provision of the Services and controlling access to the Services.",
      "source_url": "https://www.workwave.com/dpa-sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "workwave.com",
@@ -2011,7 +2223,9 @@
      "processing_countries": "US",
      "service_scope": "Embedded analytics and reporting",
      "source_url": "https://www.workwave.com/dpa-sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "GB"
     },
     {
      "provider_domain": "workwave.com",
@@ -2026,7 +2240,9 @@
      "processing_countries": "US",
      "service_scope": "Customer messaging and live chat",
      "source_url": "https://www.workwave.com/dpa-sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "IE"
     },
     {
      "provider_domain": "workwave.com",
@@ -2041,7 +2257,9 @@
      "processing_countries": "US",
      "service_scope": "Database platform (Atlas)",
      "source_url": "https://www.workwave.com/dpa-sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "workwave.com",
@@ -2056,7 +2274,9 @@
      "processing_countries": "US",
      "service_scope": "ERP – financial management, billing, revenue",
      "source_url": "https://www.workwave.com/dpa-sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "workwave.com",
@@ -2071,7 +2291,9 @@
      "processing_countries": "US",
      "service_scope": "Real-time messaging and event streaming",
      "source_url": "https://www.workwave.com/dpa-sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "workwave.com",
@@ -2086,7 +2308,9 @@
      "processing_countries": "US",
      "service_scope": "Managed cloud services",
      "source_url": "https://www.workwave.com/dpa-sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "workwave.com",
@@ -2101,7 +2325,9 @@
      "processing_countries": "US",
      "service_scope": "Mapping and routing",
      "source_url": "https://www.workwave.com/dpa-sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "workwave.com",
@@ -2116,7 +2342,9 @@
      "processing_countries": "US",
      "service_scope": "SMS/ Voice/ Email",
      "source_url": "https://www.workwave.com/dpa-sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "workwave.com",
@@ -2131,7 +2359,9 @@
      "processing_countries": "US",
      "service_scope": "Transaction processing",
      "source_url": "https://www.workwave.com/dpa-sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "549300NOMHGVQBX6S778",
+     "subprocessor_lei_country": "GB"
     }
    ]
   },
@@ -2180,7 +2410,9 @@
      "processing_countries": "",
      "service_scope": "Inc, Cloud services, United States",
      "source_url": "https://www.firstaml.com/about/help/legal/sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "ZXTILKJKG63JELOEG630",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "firstaml.com",
@@ -2195,7 +2427,9 @@
      "processing_countries": "",
      "service_scope": "Inc, Data analysis, United States",
      "source_url": "https://www.firstaml.com/about/help/legal/sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "firstaml.com",
@@ -2210,7 +2444,9 @@
      "processing_countries": "",
      "service_scope": "Inc, Customer support, United States",
      "source_url": "https://www.firstaml.com/about/help/legal/sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "firstaml.com",
@@ -2225,7 +2461,9 @@
      "processing_countries": "",
      "service_scope": "Cloud services provider, United States",
      "source_url": "https://www.firstaml.com/about/help/legal/sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "5493006MHB84DD0ZWV18",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "firstaml.com",
@@ -2240,7 +2478,9 @@
      "processing_countries": "",
      "service_scope": "Inc dba Pardot, Sales and marketing, United States",
      "source_url": "https://www.firstaml.com/about/help/legal/sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "firstaml.com",
@@ -2255,7 +2495,9 @@
      "processing_countries": "",
      "service_scope": "Inc dba Sentry, Data analysis, United States",
      "source_url": "https://www.firstaml.com/about/help/legal/sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "firstaml.com",
@@ -2270,7 +2512,9 @@
      "processing_countries": "",
      "service_scope": "Inc, Data analysis, United States",
      "source_url": "https://www.firstaml.com/about/help/legal/sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     }
    ]
   },
@@ -2319,7 +2563,9 @@
      "processing_countries": "US",
      "service_scope": "AI Services",
      "source_url": "https://www.endorlabs.com/legal/endor-labs-subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "endorlabs.com",
@@ -2334,7 +2580,9 @@
      "processing_countries": "US;EU",
      "service_scope": "Cloud Hosting",
      "source_url": "https://www.endorlabs.com/legal/endor-labs-subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "5493006MHB84DD0ZWV18",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "endorlabs.com",
@@ -2349,7 +2597,9 @@
      "processing_countries": "US;EU",
      "service_scope": "Database Management",
      "source_url": "https://www.endorlabs.com/legal/endor-labs-subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "endorlabs.com",
@@ -2364,7 +2614,9 @@
      "processing_countries": "US",
      "service_scope": "Customer Support Platform",
      "source_url": "https://www.endorlabs.com/legal/endor-labs-subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "endorlabs.com",
@@ -2379,7 +2631,9 @@
      "processing_countries": "US",
      "service_scope": "Customer Relationship Management (CRM) System",
      "source_url": "https://www.endorlabs.com/legal/endor-labs-subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "endorlabs.com",
@@ -2394,7 +2648,9 @@
      "processing_countries": "US",
      "service_scope": "Team Chat & Collaboration",
      "source_url": "https://www.endorlabs.com/legal/endor-labs-subprocessors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "RCGZFPDMRW58VJ54VR07",
+     "subprocessor_lei_country": "US"
     }
    ]
   },
@@ -2443,7 +2699,9 @@
      "processing_countries": "US;EU",
      "service_scope": "Financial planning and budgeting platform with headcount and employee data.",
      "source_url": "https://www.bluebeam.com/legal/subprocessor/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "AT"
     },
     {
      "provider_domain": "bluebeam.com",
@@ -2458,7 +2716,9 @@
      "processing_countries": "US;EU",
      "service_scope": "Project planning and management tool which may include customer or employee data in tasks.",
      "source_url": "https://www.bluebeam.com/legal/subprocessor/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "bluebeam.com",
@@ -2473,7 +2733,9 @@
      "processing_countries": "US;EU",
      "service_scope": "Project, issue tracking, documentation, and product management across engineering and product teams.",
      "source_url": "https://www.bluebeam.com/legal/subprocessor/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "bluebeam.com",
@@ -2488,7 +2750,9 @@
      "processing_countries": "US;EU",
      "service_scope": "Event registration and ticketing platform used for customer training and events.",
      "source_url": "https://www.bluebeam.com/legal/subprocessor/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "bluebeam.com",
@@ -2503,7 +2767,9 @@
      "processing_countries": "US;EU",
      "service_scope": "Design and collaboration platform which may contain customer or employee information in design artifacts.",
      "source_url": "https://www.bluebeam.com/legal/subprocessor/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "bluebeam.com",
@@ -2518,7 +2784,9 @@
      "processing_countries": "GLOBAL;US;EU",
      "service_scope": "Advertising platform using customer and prospect identifiers for campaigns.",
      "source_url": "https://www.bluebeam.com/legal/subprocessor/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "5493006MHB84DD0ZWV18",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "bluebeam.com",
@@ -2533,7 +2801,9 @@
      "processing_countries": "US;EU",
      "service_scope": "CRM and sales platforms storing customer accounts, opportunities, quotes, and engagement data.",
      "source_url": "https://www.bluebeam.com/legal/subprocessor/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "bluebeam.com",
@@ -2548,7 +2818,9 @@
      "processing_countries": "US;EU",
      "service_scope": "Collaboration and messaging platform which may contain customer and employee identifiers.",
      "source_url": "https://www.bluebeam.com/legal/subprocessor/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "RCGZFPDMRW58VJ54VR07",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "bluebeam.com",
@@ -2563,7 +2835,9 @@
      "processing_countries": "US;EU",
      "service_scope": "B2B contact enrichment and prospecting platform.",
      "source_url": "https://www.bluebeam.com/legal/subprocessor/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     }
    ]
   },
@@ -2612,7 +2886,9 @@
      "processing_countries": "US",
      "service_scope": "Data center",
      "source_url": "https://www.blackboard.com/trust-center/sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "ZXTILKJKG63JELOEG630",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "blackboard.com",
@@ -2627,7 +2903,9 @@
      "processing_countries": "US",
      "service_scope": "Document Conversion",
      "source_url": "https://www.blackboard.com/trust-center/sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "blackboard.com",
@@ -2642,7 +2920,9 @@
      "processing_countries": "US",
      "service_scope": "Usage Analytics",
      "source_url": "https://www.blackboard.com/trust-center/sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": ""
     },
     {
      "provider_domain": "blackboard.com",
@@ -2657,7 +2937,9 @@
      "processing_countries": "US",
      "service_scope": "Reporting support",
      "source_url": "https://www.blackboard.com/trust-center/sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "blackboard.com",
@@ -2672,7 +2954,9 @@
      "processing_countries": "US",
      "service_scope": "Project management toolset",
      "source_url": "https://www.blackboard.com/trust-center/sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "blackboard.com",
@@ -2687,7 +2971,9 @@
      "processing_countries": "US",
      "service_scope": "Application/server logs",
      "source_url": "https://www.blackboard.com/trust-center/sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "549300LKFJ962MZ46593",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "blackboard.com",
@@ -2702,7 +2988,9 @@
      "processing_countries": "US",
      "service_scope": "Text messaging",
      "source_url": "https://www.blackboard.com/trust-center/sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "549300CWRXC5EP004533",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "blackboard.com",
@@ -2717,7 +3005,9 @@
      "processing_countries": "US",
      "service_scope": "Allows client to send data to Salesforce in real-time",
      "source_url": "https://www.blackboard.com/trust-center/sub-processors",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     }
    ]
   },
@@ -2766,7 +3056,9 @@
      "processing_countries": "US;IE;EU",
      "service_scope": "Forum hosting provider",
      "source_url": "https://privacy.gendigital.com/privacy-center/gen-digital-subprocessors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "gendigital.com",
@@ -2781,7 +3073,9 @@
      "processing_countries": "",
      "service_scope": "Call center support",
      "source_url": "https://privacy.gendigital.com/privacy-center/gen-digital-subprocessors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "gendigital.com",
@@ -2796,7 +3090,9 @@
      "processing_countries": "US;DE",
      "service_scope": "Content management and marketing/web experience services",
      "source_url": "https://privacy.gendigital.com/privacy-center/gen-digital-subprocessors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "gendigital.com",
@@ -2811,7 +3107,9 @@
      "processing_countries": "US",
      "service_scope": "Software distribution / update tools",
      "source_url": "https://privacy.gendigital.com/privacy-center/gen-digital-subprocessors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "gendigital.com",
@@ -2826,7 +3124,9 @@
      "processing_countries": "US;IE",
      "service_scope": "Social / internet platform (links/APIs)",
      "source_url": "https://privacy.gendigital.com/privacy-center/gen-digital-subprocessors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "INR2EJN1ERAN0W5ZP974",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "gendigital.com",
@@ -2841,7 +3141,9 @@
      "processing_countries": "US;IE;SG",
      "service_scope": "Social / internet platform (links/APIs)",
      "source_url": "https://privacy.gendigital.com/privacy-center/gen-digital-subprocessors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "gendigital.com",
@@ -2856,7 +3158,9 @@
      "processing_countries": "DE",
      "service_scope": "Sales partnership",
      "source_url": "https://privacy.gendigital.com/privacy-center/gen-digital-subprocessors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "DE"
     },
     {
      "provider_domain": "gendigital.com",
@@ -2871,7 +3175,9 @@
      "processing_countries": "US",
      "service_scope": "Social media platform for customer support",
      "source_url": "https://privacy.gendigital.com/privacy-center/gen-digital-subprocessors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "gendigital.com",
@@ -2886,7 +3192,9 @@
      "processing_countries": "US",
      "service_scope": "Identity services fulfillment",
      "source_url": "https://privacy.gendigital.com/privacy-center/gen-digital-subprocessors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": ""
     },
     {
      "provider_domain": "gendigital.com",
@@ -2901,7 +3209,9 @@
      "processing_countries": "US",
      "service_scope": "SMS and email communications",
      "source_url": "https://privacy.gendigital.com/privacy-center/gen-digital-subprocessors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     }
    ]
   },
@@ -2950,7 +3260,9 @@
      "processing_countries": "US",
      "service_scope": "AI language model services",
      "source_url": "https://www.eisneramper.com/privacy-documents/eisneramper-llp-sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "eisneramper.com",
@@ -2965,7 +3277,9 @@
      "processing_countries": "US",
      "service_scope": "Productivity applications, cloud-based infrastructure, and AI language model services (Azure OpenAI)",
      "source_url": "https://www.eisneramper.com/privacy-documents/eisneramper-llp-sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "eisneramper.com",
@@ -2980,7 +3294,9 @@
      "processing_countries": "US",
      "service_scope": "Production network infrastructure management",
      "source_url": "https://www.eisneramper.com/privacy-documents/eisneramper-llp-sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "353800VHQU5VIXVUA841",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "eisneramper.com",
@@ -2995,7 +3311,9 @@
      "processing_countries": "US",
      "service_scope": "Client and vendor contact information management",
      "source_url": "https://www.eisneramper.com/privacy-documents/eisneramper-llp-sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "eisneramper.com",
@@ -3010,7 +3328,9 @@
      "processing_countries": "US",
      "service_scope": "Printed document and physical media disposal",
      "source_url": "https://www.eisneramper.com/privacy-documents/eisneramper-llp-sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "GB"
     },
     {
      "provider_domain": "eisneramper.com",
@@ -3025,7 +3345,9 @@
      "processing_countries": "US",
      "service_scope": "Accounts Payable and remittance software",
      "source_url": "https://www.eisneramper.com/privacy-documents/eisneramper-llp-sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "2549009PMFQYXXCS1H70",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "eisneramper.com",
@@ -3040,7 +3362,9 @@
      "processing_countries": "US",
      "service_scope": "Cloud-hosted Accounting and Audit software",
      "source_url": "https://www.eisneramper.com/privacy-documents/eisneramper-llp-sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "NL"
     },
     {
      "provider_domain": "eisneramper.com",
@@ -3055,7 +3379,9 @@
      "processing_countries": "US",
      "service_scope": "Data loss prevention services",
      "source_url": "https://www.eisneramper.com/privacy-documents/eisneramper-llp-sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     }
    ]
   },
@@ -3104,7 +3430,9 @@
      "processing_countries": "",
      "service_scope": "Cloud hosting platform for SaaS products",
      "source_url": "https://www.acaglobal.com/eu-gdpr-sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "ZXTILKJKG63JELOEG630",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "acaglobal.com",
@@ -3119,7 +3447,9 @@
      "processing_countries": "",
      "service_scope": "File storage and sharing with clients, as requested",
      "source_url": "https://www.acaglobal.com/eu-gdpr-sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "04EEB871XLHVNY4RZJ65",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "acaglobal.com",
@@ -3134,7 +3464,9 @@
      "processing_countries": "",
      "service_scope": "Automation tool for ACA’s tech-enabled filings solutions",
      "source_url": "https://www.acaglobal.com/eu-gdpr-sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "254900PCDSMOZBC2GF24",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "acaglobal.com",
@@ -3149,7 +3481,9 @@
      "processing_countries": "",
      "service_scope": "Marketing software",
      "source_url": "https://www.acaglobal.com/eu-gdpr-sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "acaglobal.com",
@@ -3164,7 +3498,9 @@
      "processing_countries": "",
      "service_scope": "Office 365 and Azure cloud hosting platform for SaaS products and network environment",
      "source_url": "https://www.acaglobal.com/eu-gdpr-sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "acaglobal.com",
@@ -3179,7 +3515,9 @@
      "processing_countries": "",
      "service_scope": "CRM platform and Cloud Hosting",
      "source_url": "https://www.acaglobal.com/eu-gdpr-sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "acaglobal.com",
@@ -3194,7 +3532,9 @@
      "processing_countries": "",
      "service_scope": "Sales enablement and content sharing platform",
      "source_url": "https://www.acaglobal.com/eu-gdpr-sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "acaglobal.com",
@@ -3209,7 +3549,9 @@
      "processing_countries": "",
      "service_scope": "Email retention",
      "source_url": "https://www.acaglobal.com/eu-gdpr-sub-processors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     }
    ]
   },
@@ -3258,7 +3600,9 @@
      "processing_countries": "GLOBAL",
      "service_scope": "CDN capabilities",
      "source_url": "https://hivebrite.io/legal/subprocessors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "ZXTILKJKG63JELOEG630",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "hivebrite.io",
@@ -3273,7 +3617,9 @@
      "processing_countries": "EU",
      "service_scope": "Log management, application performance metrics",
      "source_url": "https://hivebrite.io/legal/subprocessors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "hivebrite.io",
@@ -3288,7 +3634,9 @@
      "processing_countries": "US",
      "service_scope": "Social Login Data synchronization",
      "source_url": "https://hivebrite.io/legal/subprocessors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "INR2EJN1ERAN0W5ZP974",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "hivebrite.io",
@@ -3303,7 +3651,9 @@
      "processing_countries": "US",
      "service_scope": "Bing (translation of an address to GPS coordinates) – Only for end-users when browsing from China",
      "source_url": "https://hivebrite.io/legal/subprocessors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "hivebrite.io",
@@ -3318,7 +3668,9 @@
      "processing_countries": "EU",
      "service_scope": "Analytics data visualization for community administrators",
      "source_url": "https://hivebrite.io/legal/subprocessors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "hivebrite.io",
@@ -3333,7 +3685,9 @@
      "processing_countries": "US",
      "service_scope": "Payment capabilities",
      "source_url": "https://hivebrite.io/legal/subprocessors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "hivebrite.io",
@@ -3348,7 +3702,9 @@
      "processing_countries": "EU;DE;IE",
      "service_scope": "Provision of vector database services supporting AI features (storage, indexing and querying of embeddings for semantic search, recommendations and retrieval functionalities)",
      "source_url": "https://hivebrite.io/legal/subprocessors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "DE"
     },
     {
      "provider_domain": "hivebrite.io",
@@ -3363,7 +3719,9 @@
      "processing_countries": "US",
      "service_scope": "Error tracking tool",
      "source_url": "https://hivebrite.io/legal/subprocessors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "",
+     "subprocessor_lei_country": "US"
     },
     {
      "provider_domain": "hivebrite.io",
@@ -3378,7 +3736,9 @@
      "processing_countries": "EU",
      "service_scope": "Security monitoring tool overseeing configuration of our infrastructure, databases and datastorage.",
      "source_url": "https://hivebrite.io/legal/subprocessors/",
-     "last_verified_utc": "2026-12-02T00:00:00Z"
+     "last_verified_utc": "2026-12-02T00:00:00Z",
+     "subprocessor_ultimate_parent_lei": "5493006MHB84DD0ZWV18",
+     "subprocessor_lei_country": "US"
     }
    ]
   }

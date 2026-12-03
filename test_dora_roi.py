@@ -108,6 +108,16 @@ class OfflineSampleTests(unittest.TestCase):
                 self.assertEqual(r["type_of_code"], "LEI")
 
     @mock.patch("urllib.request.urlopen", side_effect=no_network)
+    def test_subcontractors_carry_gleif_level_2_parent(self, _):
+        d.run(os.path.join(HERE, "vendors.csv"), self.out, offline=True, log=lambda *_: None)
+        b0501 = read_csv(os.path.join(self.out, "b_05_01_providers.csv"))
+        parents = [r for r in b0501 if r["chain_position"].startswith("subcontractor") and r["ultimate_parent_lei"]]
+        self.assertGreater(len(parents), 10)
+        for r in parents:
+            self.assertRegex(r["ultimate_parent_lei"], d._LEI_RE)
+            self.assertNotEqual(r["ultimate_parent_lei"], r["identification_code"])
+
+    @mock.patch("urllib.request.urlopen", side_effect=no_network)
     def test_concentration_is_ranked(self, _):
         s = d.run(os.path.join(HERE, "vendors.csv"), self.out, offline=True, log=lambda *_: None)
         top = s["top_concentration"]
@@ -146,10 +156,11 @@ class LiveFetchTests(unittest.TestCase):
         self.assertEqual(seen["headers"]["authorization"], "Bearer sk_test")
         self.assertEqual(seen["headers"]["idempotency-key"], d.idempotency_key("run1", "stripe.com"))
 
-    def test_404_means_not_tracked(self):
-        def opener(req, timeout):
-            raise http_error(404)
-        self.assertIsNone(d.fetch_live("x.com", "k", "r", opener=opener))
+    def test_404_and_422_mean_not_tracked(self):
+        for code in (404, 422):
+            def opener(req, timeout, code=code):
+                raise http_error(code)
+            self.assertIsNone(d.fetch_live("x.com", "k", "r", opener=opener))
 
     def test_401_and_402_stop_the_run(self):
         for code in (401, 402, 403):

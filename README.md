@@ -45,16 +45,18 @@ python3 dora_roi.py my_vendors.csv --out roi_2026
 
 `my_vendors.csv` needs one column named `domain`, `vendor_domain`, `website` or `url` (or vendor domains in the first column). Full URLs and `www.` are fine and duplicates are dropped.
 
-Each vendor is one call to the SpecStream DORA API at **$0.05 a lookup**. A vendor with no published subprocessor list comes back as not found and is not charged. Every call sends an `Idempotency-Key` built from the run and the domain, so a retried call is charged once. Pass `--run-id` to set that scope yourself.
+Each vendor is one call to the SpecStream DORA API at **$0.05 a lookup**. A vendor whose subprocessor list we do not track comes back as not found and is not charged; a missing or used up key stops the run before anything else is called. Every call sends an `Idempotency-Key` built from the run and the domain, so a retried call is charged once. Pass `--run-id` to set that scope yourself.
 
 ## What you get
 
 | File | Contents |
 | --- | --- |
-| `b_05_01_providers.csv` | every ICT provider in the chain, direct vendors and their subcontractors, with LEI, type of code, legal name and ultimate parent LEI |
+| `b_05_01_providers.csv` | every ICT provider in the chain, direct vendors and their subcontractors, with LEI, type of code, legal name, country and GLEIF Level 2 ultimate parent LEI |
 | `b_05_02_supply_chain.csv` | one row per vendor and subcontractor link, subcontracting rank 2, processing countries, service scope, source URL and the date it was last read |
 | `concentration.csv` | each fourth party ranked by how many of your vendors rely on it, with share and a flag for systemic ICT providers |
 | `summary.json` | counts, unmatched vendors and the top of the concentration table |
+
+The live API returns each vendor's own LEI and its ultimate parent LEI, and each subcontractor's LEI. The offline sample also carries each subcontractor's country and Level 2 ultimate parent LEI from the open dataset, so you can see the full parent chain (for example a payments subcontractor and the group that owns it).
 
 Every cell is written safe for Excel (no formula injection). Join the files to the rest of your register on LEI.
 
