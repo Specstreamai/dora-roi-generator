@@ -78,6 +78,19 @@ curl -H "Authorization: Bearer $SPECSTREAM_API_KEY" \
 2. Get told when a vendor adds or changes a subprocessor: **https://specstream.ai/subprocessor-monitor**
 3. The open dataset, 10,000 SaaS and subprocessor pairs with GLEIF LEIs: [GitHub](https://github.com/Specstreamai/eu-dora-saas-subprocessors-lei), [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/eu-dora-saas-subprocessors-lei), [Kaggle](https://www.kaggle.com/datasets/specstream/eu-dora-saas-subprocessors-lei)
 
+## Free tools and the MCP server
+
+In the browser, no signup:
+
+* [Google CSE migrator](https://specstream.ai/tools/google-cse-migrator): run a Custom Search query on the drop in endpoint in the browser.
+* [Backlink checker](https://specstream.ai/tools/backlink-checker): authority, rank, referring domains and anchors for any domain.
+* [Token tax calculator](https://specstream.ai/tools/token-tax-calculator): how many tokens a search reply puts in front of your model, and what that costs. Measured script and results: [web-search-api-benchmarks/token-tax](https://github.com/Specstreamai/web-search-api-benchmarks/tree/main/token-tax).
+* [Domain profile, stripe.com](https://specstream.ai/data/domain/stripe.com): the public page for one domain, with its authority, referring domains, rank and top backlinks.
+
+For agents:
+
+* MCP server: `https://api.specstream.ai/mcp` (Streamable HTTP, Bearer key or OAuth) gives an agent the same calls. Setup for each client: [specstream.ai/docs/mcp](https://specstream.ai/docs/mcp).
+
 ## Tests
 
 ```bash
