@@ -1,5 +1,7 @@
 # DORA Register of Information generator
 
+[![SpecStream Authority](https://api.specstream.ai/v1/badge/authority?domain=specstream.ai)](https://specstream.ai/tools/backlink-checker?domain=specstream.ai)
+
 Turn a list of SaaS vendors into the supply chain part of your **DORA Register of Information**: templates **B_05.01** (ICT third party providers) and **B_05.02** (ICT service supply chains), per Commission Implementing Regulation (EU) 2024/2956, with every provider and subcontractor identified by its **GLEIF LEI**.
 
 You give it `vendors.csv`. It returns, for every vendor, the subprocessors that vendor publishes on its own subprocessor page, matched to the legal entity in the GLEIF register (Level 1 LEI and legal name, and the Level 2 ultimate parent LEI where GLEIF holds one), with the source URL of each link. Then it shows which fourth parties sit behind the most of your vendors, which is the concentration question supervisors ask first.
