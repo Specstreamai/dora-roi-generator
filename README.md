@@ -45,7 +45,7 @@ python3 dora_roi.py my_vendors.csv --out roi_2026
 
 `my_vendors.csv` needs one column named `domain`, `vendor_domain`, `website` or `url` (or vendor domains in the first column). Full URLs and `www.` are fine and duplicates are dropped.
 
-Each vendor is one call to the SpecStream DORA API at **$0.05 a lookup**. A vendor whose subprocessor list we do not track comes back as not found and is not charged; a missing or used up key stops the run before anything else is called. Every call sends an `Idempotency-Key` built from the run and the domain, so a retried call is charged once. Pass `--run-id` to set that scope yourself.
+Each vendor is one call to the SpecStream DORA API at **$0.05 a lookup**. A vendor whose subprocessor list we do not track comes back as not found and is not charged; a key that is missing, not valid or out of credit stops the run with a clear message. Every call sends an `Idempotency-Key` built from the run and the domain, so a retried call is charged once. Pass `--run-id` to set that scope yourself.
 
 ## What you get
 
